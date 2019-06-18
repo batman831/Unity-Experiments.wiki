@@ -4,12 +4,17 @@ This contains usage instructions and the algorithm/process I used to create thes
 
 ## ToC
 
-1. Experiment-1 The fake 2D shadow effect using Raycasting
-    1. [About](https://github.com/batman831/Unity-Experiments/wiki/Experiment-1-The-Fake-2D-shadow-effect-using-Raycasting-in-Unity#whats-this)
-    2. [How](https://github.com/batman831/Unity-Experiments/wiki/Experiment-1-The-Fake-2D-shadow-effect-using-Raycasting-in-Unity#how-it-works)
-        1. [Batching](https://github.com/batman831/Unity-Experiments/wiki/Optimize-the-mesh-generation.#batching)
-        2. [Iterative optimization](https://github.com/batman831/Unity-Experiments/wiki/Iterative-Optimizations)
-    3. [Setup instructions](https://github.com/batman831/Unity-Experiments/wiki/Usage-(Expt.-1)#setup-instructions)
+1. Experiment-1 Raycasting Shadows
+    1. [About](https://github.com/batman831/Unity-Experiments/wiki/Experiment-1-Raycasting-Shadows#whats-this)
+    2. [How](https://github.com/batman831/Unity-Experiments/wiki/Experiment-1-Raycasting-Shadows#how-it-works)
+        1. [Batching](https://github.com/batman831/Unity-Experiments/wiki/Experiment-1-Raycasting-Shadows-:-Mesh-optimizations#batching)
+        2. [Iterative optimization](https://github.com/batman831/Unity-Experiments/wiki/Experiment-1-Raycasting-Shadows-:-Iterative-Optimizations#the-problem)
+    3. [Setup instructions](https://github.com/batman831/Unity-Experiments/wiki/Experiment-1-Raycasting-Shadows-:-Usage)
+
+2. Experiment-2  Random terrain generation
+    1. [About](https://github.com/batman831/Unity-Experiments/wiki/Experiment-2-Random-Terrain-Generation#whats-this)
+    2. [How](https://github.com/batman831/Unity-Experiments/wiki/Experiment-2-Random-Terrain-Generation-:-The-How)
+    3. [Usage] (https://github.com/batman831/Unity-Experiments/wiki/Experiment-2-Random-Terrain-Generation-:-Usage)
 
 
 
