@@ -14,7 +14,7 @@ This contains usage instructions and the algorithm/process I used to create thes
 2. Experiment-2  Random terrain generation
     1. [About](https://github.com/batman831/Unity-Experiments/wiki/Experiment-2-Random-Terrain-Generation#whats-this)
     2. [How](https://github.com/batman831/Unity-Experiments/wiki/Experiment-2-Random-Terrain-Generation-:-The-How)
-    3. [Usage] (https://github.com/batman831/Unity-Experiments/wiki/Experiment-2-Random-Terrain-Generation-:-Usage)
+    3. [Usage](https://github.com/batman831/Unity-Experiments/wiki/Experiment-2-Random-Terrain-Generation-:-Usage)
 
 
 
