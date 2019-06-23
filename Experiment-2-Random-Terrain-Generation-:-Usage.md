@@ -1,12 +1,16 @@
 ## Setting up
 
+**Important** : The shaders and hence materials used for texturing and painting terrain are created using Shader Graphs. This means that to view these shaders your Unity Project must be using Light-weight Rendering Pipeline (LWRP). The best way to ensure this is to create a new Unity Project and select the LWRP template.
+
 If you just clone the Random Terrain folder and import it into one of your unity projects, and then open the Random Terrain.unity scene, you should already have everything set-up. In case things don't work out this way, there's no problem because the scene is easy to setup manually.
 
 1. Create an Empty Scene.
-2. Create an empty game object and reset it's position to origin.
-3. Add the TerrainGenerator.cs to the object as one of it's component. The script would automatically add Mesh Renderer and Mesh Filter components.
+2. Create 2 empty game objects and reset their position to origin.
+3. Add the TerrainGenerator.cs to one object as one of it's component. The script would automatically add Mesh Renderer and Mesh Filter components.
 
-**Important** :- The mesh renderer does not come with any default materials. So make sure to add a material to your Mesh Renderer before proceeding so that the generated terrain renders correctly. For now, a simple Default Diffuse (comes by default) would do just fine.
+**Important** :- The mesh renderer does not come with any default materials. So make sure to add a material to your Mesh Renderer before proceeding so that the generated terrain renders correctly. For now, select ColorHeight_Noisy. For more details, read the page on Shaders for terrain on this wiki.
+
+4. Manually add MeshFilter and MeshRenderer components to the other. Use the material WaterWavy for this object. Call this object Water Mesh. In the terrain generator script you would have to reference this object.
 
 4. Initialize the parameters in TerrainGenerator with their default values. For this you are provided with a file called TerrainGenerator_defaults.preset. Click on that slider icon adjacent to gear icon in TerrainGenerator component header in the inspector. Load it. You are done.
 
